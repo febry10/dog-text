@@ -3,10 +3,16 @@
 
 Writes exactly one line - the funniest text message a dog would send its
 owner if it had a phone - to /output/entry.txt.
+
+Why this line works: it is a deadpan, self-defeating confession. The dog
+brags about burying the shoe where its owner will never find it, then
+immediately admits it forgot where it buried it too - the crime, the
+taunt, and the punchline all collapse on the dog itself.
 """
 
 import os
 
+# The entry: a deadpan confession - the dog buried the shoe, then forgot where.
 ENTRY = "i buried your shoe in the yard. you will never find it. i forgot where it is too"
 
 
